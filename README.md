@@ -2,6 +2,10 @@
 
 A simple Model Context Protocol (MCP) server that provides basic calculator functionality through MCP tools.
 
+<a href="https://glama.ai/mcp/servers/@tech-sushant/calculator-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@tech-sushant/calculator-mcp/badge" alt="Calculator Server MCP server" />
+</a>
+
 ## Features
 
 This MCP server provides the following calculator tools:
